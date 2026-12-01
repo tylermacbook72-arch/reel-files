@@ -4,3 +4,4 @@ media/*.m4a
 media/audio*/
 samples/
 __pycache__/
+media/*.mov
