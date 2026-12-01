@@ -1,6 +1,6 @@
 {
- "video_file": "video3.mp4",
- "words_file": "words.json",
+ "video_file": "video4.mov",
+ "words_file": "words4.json",
  "face_cam_height": 0.3625,
  "seam": 0.365
 }

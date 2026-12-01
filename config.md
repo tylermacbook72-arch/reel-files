@@ -25,7 +25,8 @@
 - Half the reels mirror the face cam (top part) only; the chart stays unflipped so its text and candles read correctly
 
 ## Base video
-- Current: new "Video 2" uploaded 2026-11-26 (video3.mp4; same voice track as the original, so it reuses words.json; face cam = top 36.25%). It has its own built-in follow graphic, so the added follow animation is OFF for it.
+- Current: "Video 3" uploaded 2026-12-01 (video4.mov, words4.json with the usual fixes: 86% win rate / Topstep / "after apparently sweeping it" / "So follow if you want..."; face cam = top 36.25%). Has its own follow graphic, so the added follow animation is OFF.
+- Previous: new "Video 2" (video3.mp4, words.json), Nov 26 - Dec 1
 - Video 2 settings (if switching back): video2.mp4, words2.json, face_cam_height 0.391, seam 0.394, follow_start 39.36
 - Transcript fixes: "80 %" -> "86%", "top step" -> "Topstep" (raw transcript in words2.orig.json)
 - Long sentences are also split at commas (14 parts)
